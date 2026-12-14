@@ -1,0 +1,23 @@
+# Python 3.9 recommended. Run `pip freeze` on the machine used for the study and pin the exact versions before release.
+torch
+torchvision
+segmentation-models-pytorch
+albumentations
+opencv-python
+numpy
+scipy
+pandas
+pillow
+tqdm
+joblib
+scikit-learn
+lifelines
+openpyxl
+matplotlib
+# 3D tumor morphology features (clinical/morphology step only)
+scikit-image
+open3d
+trimesh
+PyWavelets
+largestinteriorrectangle
+ipython
